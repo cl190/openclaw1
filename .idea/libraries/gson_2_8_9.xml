@@ -1,0 +1,21 @@
+<component name="libraryTable">
+  <library name="gson-2.8.9">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../AAAJAR/gson-2.8.9.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../AAAJAR/javax.annotation.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../AAAJAR/javax.ejb.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../AAAJAR/javax.jms.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../AAAJAR/javax.persistence.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../AAAJAR/javax.resource.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../AAAJAR/javax.servlet.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../AAAJAR/javax.servlet.jsp.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../AAAJAR/javax.servlet.jsp.jstl.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../AAAJAR/javax.transaction.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../AAAJAR/jstl-1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../AAAJAR/mysql-connector-j-9.5.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../AAAJAR/standard-1.1.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
